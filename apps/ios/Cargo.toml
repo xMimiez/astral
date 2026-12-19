@@ -74,6 +74,9 @@ version = "0.3"
 default-features = false
 features = ["std", "WKUserContentController", "WKUserScript", "WKWebViewConfiguration"]
 
+[target.'cfg(target_os = "ios")'.dependencies.wuff]
+version = "0.2.10"
+
 [lints.rust]
 nonstandard_style = "deny"
 unsafe_op_in_unsafe_fn = "deny"
